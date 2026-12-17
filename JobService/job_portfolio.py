@@ -4,7 +4,6 @@ from LocalDataStore.local_data_store import LocalDataStore
 
 ALLOWED_PATTERN = re.compile(r"^[A-Za-z0-9\s\.,\-\+\#\/&()']+$")
 
-
 class JobPortfolio:
     def __init__(self, portfolioId: str = "P-001", data_store=None):
         self.portfolioId = portfolioId
